@@ -1,0 +1,6 @@
+framework:
+  rate_limiter:
+    contact_per_user:
+      policy: token_bucket
+      limit: 1
+      rate: { interval: '3600 seconds', amount: 1 }

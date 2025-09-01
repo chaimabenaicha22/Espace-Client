@@ -1,0 +1,13 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+
+  App\:
+    resource: '../src/'
+    exclude: '../src/{DependencyInjection,Entity,Tests,Kernel.php}'
+
+  App\Security\LoginSuccessHandler: ~
+  App\Security\LogoutSuccessHandler: ~
+
+parameters: {}
